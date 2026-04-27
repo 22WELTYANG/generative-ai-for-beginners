@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>智能天气建议助手</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>🌤️ 智能天气建议助手</h1>
+      <p class="subtitle">自动识别你的位置并给出天气 + 个性化建议</p>
+
+      <section class="controls">
+        <button id="locateBtn">使用我的当前位置</button>
+        <div class="search-row">
+          <input id="cityInput" type="text" placeholder="或输入城市（如 Beijing / Shanghai）" />
+          <button id="searchBtn">查询城市</button>
+        </div>
+      </section>
+
+      <section id="status" class="status">准备就绪，点击按钮开始查询。</section>
+
+      <section id="weatherCard" class="card hidden">
+        <h2 id="locationName">-</h2>
+        <div class="weather-grid">
+          <div><span>当前温度</span><strong id="temp">-</strong></div>
+          <div><span>体感温度</span><strong id="feelsLike">-</strong></div>
+          <div><span>天气状况</span><strong id="condition">-</strong></div>
+          <div><span>风速</span><strong id="wind">-</strong></div>
+          <div><span>湿度</span><strong id="humidity">-</strong></div>
+          <div><span>今天降雨概率</span><strong id="rainProb">-</strong></div>
+          <div><span>紫外线指数</span><strong id="uv">-</strong></div>
+          <div><span>日间温度范围</span><strong id="tempRange">-</strong></div>
+        </div>
+      </section>
+
+      <section id="tipsCard" class="card hidden">
+        <h2>🧠 智能建议</h2>
+        <ul id="tipsList"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
